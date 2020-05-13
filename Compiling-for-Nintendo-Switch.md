@@ -20,7 +20,7 @@ make -j4 TARGET_SWITCH=1
 The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.
 
 ### Additional info
-By default A/B is bound to B/Y, because switch-sdl2 swaps A/B and X/Y to match the X360 positions.
+By default A/B is bound to B/Y, because switch-sdl2 swaps A/B and X/Y to match the X360 positions and I don't like the fix I used in `oldtesting`.
 To rebind to A/X, either use the in-game menu or set these two lines in sm64config.txt:
 ```
 key_a 0026 1001 1103 
