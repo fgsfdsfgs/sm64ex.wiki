@@ -5,7 +5,9 @@ You might need to build and install [libaudiofile](https://github.com/mpruett/au
 
 #### 2. Obtain the toolchain and dependencies.
 You will need the latest version of devkitA64 and some Switch portlibs. You can install the dependencies using dkp-pacman:
-```(dkp-)pacman -S devkitpro-pkgbuild-helpers libnx switch-tools switch-mesa switch-libdrm_nouveau switch-sdl2```
+```
+(dkp-)pacman -S devkitpro-pkgbuild-helpers libnx switch-tools switch-mesa switch-libdrm_nouveau switch-sdl2
+```
 
 ### 3. Build.
 ```
