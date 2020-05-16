@@ -10,13 +10,17 @@ You will need the latest version of devkitA64 and some Switch portlibs. You can 
 ```
 
 ### 3. Build.
+Obtain the `switch` branch of this repo, then `cd` to its directory and execute
 ```
 source $DEVKITPRO/switchvars.sh
-# If you want the analog camera and other enhancements
-make -j4 TARGET_SWITCH=1 BETTERCAMERA=1
-# If you don't
-make -j4 TARGET_SWITCH=1
+make -j4
 ```
+There are additional options that can be enabled at compile time by appending them to the `make` invocation, e.g.
+`make BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4`:
+* `BETTERCAMERA`: enables [analog camera movement](https://github.com/FazanaJ/puppycam) and the camera settings menu (default 0);
+* `NODRAWINGDISTANCE`: enables the "unlimited draw distance" patch (default 0; some gameplay-related discrepancies may occur);
+* `EXT_OPTIONS_MENU`: enables the extended options menu (default 1; press R in the pause menu to open it).
+
 
 ### 4. Run.
 The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.
