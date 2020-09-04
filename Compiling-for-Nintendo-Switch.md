@@ -1,8 +1,6 @@
 ### 1. Build the game for your native platform.
 See [the upstream wiki](https://github.com/sm64pc/sm64pc/wiki) for directions. Needed to get the tools required to build the game. If you're using MSYS2 on Windows, switch to the MINGW64/32 environment and build it there.
 
-You might need to build and install [libaudiofile](https://github.com/mpruett/audiofile). Just install automake from pacman and `./autogen.sh && make && make install`.
-
 ### 2. Obtain the toolchain and dependencies.
 You will need the latest version of devkitA64 and some Switch portlibs. You can install the dependencies using dkp-pacman:
 ```
