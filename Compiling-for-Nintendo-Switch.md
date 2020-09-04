@@ -19,8 +19,13 @@ There are additional options that can be enabled at compile time by appending th
 `make BETTERCAMERA=1 NODRAWINGDISTANCE=1 -j4`:
 * `BETTERCAMERA`: enables [analog camera movement](https://github.com/FazanaJ/puppycam) and the camera settings menu (default 0);
 * `NODRAWINGDISTANCE`: enables the "unlimited draw distance" patch (default 0; some gameplay-related discrepancies may occur);
-* `EXT_OPTIONS_MENU`: enables the extended options menu (default 1; press R in the pause menu to open it).
+* `EXT_OPTIONS_MENU`: enables the extended options menu (default 1; press R in the pause menu to open it);
+* `EXTERNAL_DATA`: enables loading resources from external files (the ones in the `res` folder; if you select this one, don't forget to copy that folder along with the NRO!).
 
+Before executing `make`, if you wish, you can apply the 60 FPS patch:
+```
+git apply enhancements/60fps_ex.patch
+```
 
 ### 4. Run.
 The NRO is in `build/{lang}_nx`. Rename it to `sm64.nro` and copy it to `sdmc:/switch/sm64`. Run using hbmenu.
